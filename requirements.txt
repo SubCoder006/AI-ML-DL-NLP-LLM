@@ -1,0 +1,49 @@
+# core
+numpy
+pandas
+scipy
+
+# visualisation
+matplotlib
+seaborn
+plotly
+
+# machine learning
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+statsmodels
+joblib
+
+# deep learning
+torch
+torchvision
+torchaudio
+tensorflow        # includes keras
+
+# NLP
+nltk
+spacy
+gensim            # ready-made Word2Vec
+transformers
+datasets
+tokenizers
+sentencepiece
+sentence-transformers
+accelerate
+
+# computer vision
+opencv-python
+pillow
+
+# scraping and web apps
+beautifulsoup4
+requests
+flask
+streamlit
+
+# notebooks and utilities
+jupyter
+ipykernel
+tqdm
